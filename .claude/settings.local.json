@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(sp.constitution)",
+      "Skill(sp.specify)",
+      "Bash(git fetch --all --prune)",
+      "Skill(sp.plan)",
+      "Bash(.specify/scripts/powershell/setup-plan.ps1 -Json)",
+      "Skill(sp.tasks)",
+      "Skill(sp.implement)",
+      "Bash(python -m todo_cli --help)"
+    ]
+  }
+}
